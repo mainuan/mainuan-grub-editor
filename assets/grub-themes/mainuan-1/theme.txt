@@ -1,0 +1,41 @@
+# GRUB MAINUAN 1  (based on the Big Linux layout)
+desktop-image: "background.png"
+desktop-color: "#3d3c3a"
+title-text: ""
+message-color: "#f2f3f7"
+message-bg-color: "#343233"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ boot_menu {
+  left = 10%
+  top = 31%
+  width = 80%
+  height = 54%
+  item_color = "#f2f3f7"
+  selected_item_color = "#ffffff"
+  icon_width = 32
+  icon_height = 32
+  item_icon_space = 28
+  item_height = 40
+  item_padding = 10
+  item_spacing = 8
+  menu_pixmap_style = "menu_*.png"
+  selected_item_pixmap_style = "select_*.png"
+  scrollbar = true
+  scrollbar_width = 10
+  scrollbar_thumb = "sb_thumb_*.png"
+}
+
++ label {
+  id = "__timeout__"
+  left = 0
+  top = 87%
+  width = 100%
+  align = "center"
+  color = "#d6d6d6"
+  text = "Booting in %d seconds"
+}
